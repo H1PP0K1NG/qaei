@@ -1,0 +1,103 @@
+# Basic | Legacy Airline | annual cruise only | all USD are USD2024
+# NOx is reported as NO2-equivalent mass. Climate quantities use GWP100.
+# NA means a required input is unavailable.
+
+[configuration]
+cruise_km_one_way = 5239.609038
+cruise_hours_one_way = 6.295553326
+cruise_start_mass_kg = 81177.74726
+cruise_end_mass_kg = 66580
+cruise_altitude_m = 10700
+fuel_kg_per_flight = 14597.74726
+gc_reference_nox_kg = 28100000
+provided_emissions_integral_kg = 28000000
+jet_fuel_price_2024_usd_per_kg = 0.772042823
+saf_contrail_reduction_fraction = 0.43
+
+[BAU]
+flights = 730
+distance_km_one_way = 5239.609038
+available_seat_km = 787932407.2
+fuel_kg = 10656355.5
+fuel_expense_usd = 8227162.782
+co2_kg = 33674083.38
+nox_kg_as_no2 = 148668.6865
+nvpm_kg = 56.38204651
+nvpm_particles = 1.679702106e+21
+so2_kg = 12531.87407
+sulphate_h2so4_kg = 391.6210646
+geos_chem_nox_scale = 0.005290700587
+global_ozone_change_tg = 0.0003645850531
+surface_ozone_min_pptv = -0.000940151947
+surface_ozone_max_pptv = 0.1998661126
+surface_pm25_min_ng_m3 = -0.003350281896
+surface_pm25_max_ng_m3 = 0.03418902128
+exposure_ozone_ppbv = 4.117157508e-05
+exposure_pm25_ug_m3 = 4.25057755e-06
+ozone_mortalities = 1.262755521
+ozone_mortalities_jerrett = 0.3779807224
+pm25_mortalities = 1.414308267
+co2_tco2e = 33674.08338
+nox_tco2e = 5158.803421
+contrail_annual_ef_j = -4.870012119e+15
+contrail_mean_ef_j_per_km = -1290883709
+contrail_tco2e = -1444.001415
+contrail_cooling_percent = 52.05479452
+contrail_warming_percent = 41.64383562
+contrail_zero_percent = 6.301369863
+cost_co2_usd = 7610342.843
+cost_nox_usd = 1165889.573
+cost_contrail_usd = -326344.3199
+cost_ozone_usd = 16327428.88
+cost_pm25_usd = 18287005.9
+cost_total_external_usd = 43064322.87
+cost_total_external_usd_per_ask = 0.0546548441
+cost_co2_plus_nox_usd = 8776232.416
+
+[SAF]
+flights = 730
+distance_km_one_way = 5239.609038
+available_seat_km = 787932407.2
+fuel_kg = 10656355.5
+fuel_expense_usd = 16454325.56
+co2_kg = 33674083.38
+nox_kg_as_no2 = 141235.2522
+nvpm_kg = 28.19102326
+nvpm_particles = 8.398510532e+20
+so2_kg = 0
+sulphate_h2so4_kg = 0
+geos_chem_nox_scale = 0.005026165557
+global_ozone_change_tg = 0.0003463558005
+surface_ozone_min_pptv = -0.0008931443496
+surface_ozone_max_pptv = 0.189872807
+surface_pm25_min_ng_m3 = -0.003182767801
+surface_pm25_max_ng_m3 = 0.03247957021
+exposure_ozone_ppbv = 3.911299633e-05
+exposure_pm25_ug_m3 = 4.038048673e-06
+ozone_mortalities = 1.199617719
+ozone_mortalities_jerrett = 0.359081684
+pm25_mortalities = 1.34359285
+co2_tco2e = 33674.08338
+nox_tco2e = 4900.86325
+contrail_annual_ef_j = -2.775906908e+15
+contrail_mean_ef_j_per_km = -735803713.9
+contrail_tco2e = -823.0808067
+contrail_cooling_percent = 52.05479452
+contrail_warming_percent = 41.64383562
+contrail_zero_percent = 6.301369863
+cost_co2_usd = 7610342.843
+cost_nox_usd = 1107595.095
+cost_contrail_usd = -186016.2623
+cost_ozone_usd = 15511057.11
+cost_pm25_usd = 17372655.55
+cost_total_external_usd = 41415634.33
+cost_total_external_usd_per_ask = 0.05256242027
+cost_co2_plus_nox_usd = 8717937.938
+
+[comparison]
+saf_fuel_premium_usd = 8227162.782
+saf_avoided_co2_plus_nox_cost_usd = 58294.47866
+saf_remaining_benefit_to_break_even_usd = 8168868.304
+saf_avoided_total_external_cost_usd = 1648688.545
+saf_net_benefit_usd = -6578474.238
+saf_break_even_price_multiplier = 1.200395761
